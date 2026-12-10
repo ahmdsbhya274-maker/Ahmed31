@@ -1,0 +1,26 @@
+name: ahmed31_flutter_app
+description: Flutter project built via GitHub Actions.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+# ==========================================================
+# ملاحظات سريعة عن المشاكل المتوقعة في البناء والتشغيل:
+# 1. غياب ملف lib/main.dart يسبب فشل بناء الـ APK حتى لو وُجد pubspec.yaml.
+# 2. أي خطأ في المسافات البادئة (Indentation) داخل YAML يوقف القراءة فوراً.
+# 3. إضافة مكتبات خارجية غير متوافقة مع إصدار Dart/Flutter في الـ workflow قد تسبب تعارضاً.
+# 4. مشاكل Gradle أو الذاكرة أثناء بناء APK على GitHub Actions قد تتطلب ضبط إعدادات البناء أو الاعتمادية.
+# ==========================================================
